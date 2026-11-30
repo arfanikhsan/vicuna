@@ -1,0 +1,6 @@
+/dist/
+/.bundle/
+/vendor/
+*.rbz
+.DS_Store
+Thumbs.db
